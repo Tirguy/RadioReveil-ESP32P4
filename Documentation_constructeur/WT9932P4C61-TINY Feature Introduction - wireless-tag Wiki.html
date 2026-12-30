@@ -1,0 +1,2105 @@
+<!DOCTYPE html>
+<html lang="en" class="heading_no_counter"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="keywords" content="WT9932P4C61-TINY, WT01P461-S1, ESP32-P4, ESP32-C61, Wi-Fi 6, BLE 5.3, MIPI CSI, MIPI DSI, USB, MicroSD">
+    
+    
+    <meta name="description" content="">
+    
+    <meta name="generator" content="teedoc">
+    <meta name="theme" content="teedoc-plugin-theme-default">
+    
+        
+        <meta name="markdown-generator" content="teedoc-plugin-markdown-parser">
+        
+        <script>
+MathJax = {"loader": {"load": ["output/svg"]}, "tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]]}, "svg": {"fontCache": "global"}};
+</script>
+        
+        <script id="MathJax-script" async="" src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/tex-mml-chtml_CzSu.js"></script>
+        
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/pre_main_CzSu.js"></script>
+        
+        <link rel="stylesheet" href="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/prism.min_CzSu.css" type="text/css">
+        
+        <link rel="stylesheet" href="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/viewer.min_CzSu.css" type="text/css">
+        
+        <link rel="stylesheet" href="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/dark_CzSu.css" type="text/css">
+        
+        <link rel="stylesheet" href="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/light_CzSu.css" type="text/css">
+        
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/jquery.min_CzSu.js"></script><script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/svg_CzSu.js" charset="UTF-8"></script>
+        
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/split_CzSu.js"></script>
+        
+        <link rel="stylesheet" href="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/style_CzSu.css" type="text/css">
+        
+        <link rel="stylesheet" href="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/custom_CzSu.css" type="text/css">
+        
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/ga_CzSu.js"></script><script async="" src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/js_CzSu"></script>
+        
+    
+    
+    <title>WT9932P4C61-TINY Feature Introduction - wireless-tag Wiki</title>
+    
+    <script type="text/javascript">js_vars = {}</script>
+    <script type="text/javascript">metadata = {"tags": ["WT9932P4C61-TINY", "WT01P461-S1", "ESP32-P4", "ESP32-C61"], "date": "2026-09-22", "update": [{"date": "2026-09-22", "author": "Yobie Zhou", "version": "1.0.1", "content": "Updated the board appearance image"}, {"date": "2026-06-25", "author": "Kirto", "version": "1.0.0", "content": "Initial document release"}], "ts": 1790006400, "author": "", "brief": "", "cover": "", "update_open": false}</script>
+<script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/clipboard.min_CzSu.js"></script><script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/tex_CzSu.js" charset="UTF-8"></script><style>
+        a[aria-disabled="true"] { pointer-events: none; }
+        #navbar-search-slot, #navbar-search-slot * { pointer-events: auto; }
+      </style><style type="text/css">.CtxtMenu_InfoClose {  top:.2em; right:.2em;}
+.CtxtMenu_InfoContent {  overflow:auto; text-align:left; font-size:80%;  padding:.4em .6em; border:1px inset; margin:1em 0px;  max-height:20em; max-width:30em; background-color:#EEEEEE;  white-space:normal;}
+.CtxtMenu_Info.CtxtMenu_MousePost {outline:none;}
+.CtxtMenu_Info {  position:fixed; left:50%; width:auto; text-align:center;  border:3px outset; padding:1em 2em; background-color:#DDDDDD;  color:black;  cursor:default; font-family:message-box; font-size:120%;  font-style:normal; text-indent:0; text-transform:none;  line-height:normal; letter-spacing:normal; word-spacing:normal;  word-wrap:normal; white-space:nowrap; float:none; z-index:201;  border-radius: 15px;                     /* Opera 10.5 and IE9 */  -webkit-border-radius:15px;               /* Safari and Chrome */  -moz-border-radius:15px;                  /* Firefox */  -khtml-border-radius:15px;                /* Konqueror */  box-shadow:0px 10px 20px #808080;         /* Opera 10.5 and IE9 */  -webkit-box-shadow:0px 10px 20px #808080; /* Safari 3 & Chrome */  -moz-box-shadow:0px 10px 20px #808080;    /* Forefox 3.5 */  -khtml-box-shadow:0px 10px 20px #808080;  /* Konqueror */  filter:progid:DXImageTransform.Microsoft.dropshadow(OffX=2, OffY=2, Color="gray", Positive="true"); /* IE */}
+</style><style type="text/css">.CtxtMenu_MenuClose {  position:absolute;  cursor:pointer;  display:inline-block;  border:2px solid #AAA;  border-radius:18px;  -webkit-border-radius: 18px;             /* Safari and Chrome */  -moz-border-radius: 18px;                /* Firefox */  -khtml-border-radius: 18px;              /* Konqueror */  font-family: "Courier New", Courier;  font-size:24px;  color:#F0F0F0}
+.CtxtMenu_MenuClose span {  display:block; background-color:#AAA; border:1.5px solid;  border-radius:18px;  -webkit-border-radius: 18px;             /* Safari and Chrome */  -moz-border-radius: 18px;                /* Firefox */  -khtml-border-radius: 18px;              /* Konqueror */  line-height:0;  padding:8px 0 6px     /* may need to be browser-specific */}
+.CtxtMenu_MenuClose:hover {  color:white!important;  border:2px solid #CCC!important}
+.CtxtMenu_MenuClose:hover span {  background-color:#CCC!important}
+.CtxtMenu_MenuClose:hover:focus {  outline:none}
+</style><style type="text/css">.CtxtMenu_Menu {  position:absolute;  background-color:white;  color:black;  width:auto; padding:5px 0px;  border:1px solid #CCCCCC; margin:0; cursor:default;  font: menu; text-align:left; text-indent:0; text-transform:none;  line-height:normal; letter-spacing:normal; word-spacing:normal;  word-wrap:normal; white-space:nowrap; float:none; z-index:201;  border-radius: 5px;                     /* Opera 10.5 and IE9 */  -webkit-border-radius: 5px;             /* Safari and Chrome */  -moz-border-radius: 5px;                /* Firefox */  -khtml-border-radius: 5px;              /* Konqueror */  box-shadow:0px 10px 20px #808080;         /* Opera 10.5 and IE9 */  -webkit-box-shadow:0px 10px 20px #808080; /* Safari 3 & Chrome */  -moz-box-shadow:0px 10px 20px #808080;    /* Forefox 3.5 */  -khtml-box-shadow:0px 10px 20px #808080;  /* Konqueror */}
+.CtxtMenu_MenuItem {  padding: 1px 2em;  background:transparent;}
+.CtxtMenu_MenuArrow {  position:absolute; right:.5em; padding-top:.25em; color:#666666;  font-family: null; font-size: .75em}
+.CtxtMenu_MenuActive .CtxtMenu_MenuArrow {color:white}
+.CtxtMenu_MenuArrow.CtxtMenu_RTL {left:.5em; right:auto}
+.CtxtMenu_MenuCheck {  position:absolute; left:.7em;  font-family: null}
+.CtxtMenu_MenuCheck.CtxtMenu_RTL { right:.7em; left:auto }
+.CtxtMenu_MenuRadioCheck {  position:absolute; left: .7em;}
+.CtxtMenu_MenuRadioCheck.CtxtMenu_RTL {  right: .7em; left:auto}
+.CtxtMenu_MenuInputBox {  padding-left: 1em; right:.5em; color:#666666;  font-family: null;}
+.CtxtMenu_MenuInputBox.CtxtMenu_RTL {  left: .1em;}
+.CtxtMenu_MenuComboBox {  left:.1em; padding-bottom:.5em;}
+.CtxtMenu_MenuSlider {  left: .1em;}
+.CtxtMenu_SliderValue {  position:absolute; right:.1em; padding-top:.25em; color:#333333;  font-size: .75em}
+.CtxtMenu_SliderBar {  outline: none; background: #d3d3d3}
+.CtxtMenu_MenuLabel {  padding: 1px 2em 3px 1.33em;  font-style:italic}
+.CtxtMenu_MenuRule {  border-top: 1px solid #DDDDDD;  margin: 4px 3px;}
+.CtxtMenu_MenuDisabled {  color:GrayText}
+.CtxtMenu_MenuActive {  background-color: #606872;  color: white;}
+.CtxtMenu_MenuDisabled:focus {  background-color: #E8E8E8}
+.CtxtMenu_MenuLabel:focus {  background-color: #E8E8E8}
+.CtxtMenu_ContextMenu:focus {  outline:none}
+.CtxtMenu_ContextMenu .CtxtMenu_MenuItem:focus {  outline:none}
+.CtxtMenu_SelectionMenu {  position:relative; float:left;  border-bottom: none; -webkit-box-shadow:none; -webkit-border-radius:0px; }
+.CtxtMenu_SelectionItem {  padding-right: 1em;}
+.CtxtMenu_Selection {  right: 40%; width:50%; }
+.CtxtMenu_SelectionBox {  padding: 0em; max-height:20em; max-width: none;  background-color:#FFFFFF;}
+.CtxtMenu_SelectionDivider {  clear: both; border-top: 2px solid #000000;}
+.CtxtMenu_Menu .CtxtMenu_MenuClose {  top:-10px; left:-10px}
+</style><style id="MJX-CHTML-styles">
+mjx-container[jax="CHTML"] {
+  line-height: 0;
+}
+
+mjx-container [space="1"] {
+  margin-left: .111em;
+}
+
+mjx-container [space="2"] {
+  margin-left: .167em;
+}
+
+mjx-container [space="3"] {
+  margin-left: .222em;
+}
+
+mjx-container [space="4"] {
+  margin-left: .278em;
+}
+
+mjx-container [space="5"] {
+  margin-left: .333em;
+}
+
+mjx-container [rspace="1"] {
+  margin-right: .111em;
+}
+
+mjx-container [rspace="2"] {
+  margin-right: .167em;
+}
+
+mjx-container [rspace="3"] {
+  margin-right: .222em;
+}
+
+mjx-container [rspace="4"] {
+  margin-right: .278em;
+}
+
+mjx-container [rspace="5"] {
+  margin-right: .333em;
+}
+
+mjx-container [size="s"] {
+  font-size: 70.7%;
+}
+
+mjx-container [size="ss"] {
+  font-size: 50%;
+}
+
+mjx-container [size="Tn"] {
+  font-size: 60%;
+}
+
+mjx-container [size="sm"] {
+  font-size: 85%;
+}
+
+mjx-container [size="lg"] {
+  font-size: 120%;
+}
+
+mjx-container [size="Lg"] {
+  font-size: 144%;
+}
+
+mjx-container [size="LG"] {
+  font-size: 173%;
+}
+
+mjx-container [size="hg"] {
+  font-size: 207%;
+}
+
+mjx-container [size="HG"] {
+  font-size: 249%;
+}
+
+mjx-container [width="full"] {
+  width: 100%;
+}
+
+mjx-box {
+  display: inline-block;
+}
+
+mjx-block {
+  display: block;
+}
+
+mjx-itable {
+  display: inline-table;
+}
+
+mjx-row {
+  display: table-row;
+}
+
+mjx-row > * {
+  display: table-cell;
+}
+
+mjx-mtext {
+  display: inline-block;
+}
+
+mjx-mstyle {
+  display: inline-block;
+}
+
+mjx-merror {
+  display: inline-block;
+  color: red;
+  background-color: yellow;
+}
+
+mjx-mphantom {
+  visibility: hidden;
+}
+
+_::-webkit-full-page-media, _:future, :root mjx-container {
+  will-change: opacity;
+}
+
+mjx-assistive-mml {
+  position: absolute !important;
+  top: 0px;
+  left: 0px;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 1px 0px 0px 0px !important;
+  border: 0px !important;
+  display: block !important;
+  width: auto !important;
+  overflow: hidden !important;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+mjx-assistive-mml[display="block"] {
+  width: 100% !important;
+}
+
+mjx-c::before {
+  display: block;
+  width: 0;
+}
+
+.MJX-TEX {
+  font-family: MJXZERO, MJXTEX;
+}
+
+.TEX-B {
+  font-family: MJXZERO, MJXTEX-B;
+}
+
+.TEX-I {
+  font-family: MJXZERO, MJXTEX-I;
+}
+
+.TEX-MI {
+  font-family: MJXZERO, MJXTEX-MI;
+}
+
+.TEX-BI {
+  font-family: MJXZERO, MJXTEX-BI;
+}
+
+.TEX-S1 {
+  font-family: MJXZERO, MJXTEX-S1;
+}
+
+.TEX-S2 {
+  font-family: MJXZERO, MJXTEX-S2;
+}
+
+.TEX-S3 {
+  font-family: MJXZERO, MJXTEX-S3;
+}
+
+.TEX-S4 {
+  font-family: MJXZERO, MJXTEX-S4;
+}
+
+.TEX-A {
+  font-family: MJXZERO, MJXTEX-A;
+}
+
+.TEX-C {
+  font-family: MJXZERO, MJXTEX-C;
+}
+
+.TEX-CB {
+  font-family: MJXZERO, MJXTEX-CB;
+}
+
+.TEX-FR {
+  font-family: MJXZERO, MJXTEX-FR;
+}
+
+.TEX-FRB {
+  font-family: MJXZERO, MJXTEX-FRB;
+}
+
+.TEX-SS {
+  font-family: MJXZERO, MJXTEX-SS;
+}
+
+.TEX-SSB {
+  font-family: MJXZERO, MJXTEX-SSB;
+}
+
+.TEX-SSI {
+  font-family: MJXZERO, MJXTEX-SSI;
+}
+
+.TEX-SC {
+  font-family: MJXZERO, MJXTEX-SC;
+}
+
+.TEX-T {
+  font-family: MJXZERO, MJXTEX-T;
+}
+
+.TEX-V {
+  font-family: MJXZERO, MJXTEX-V;
+}
+
+.TEX-VB {
+  font-family: MJXZERO, MJXTEX-VB;
+}
+
+mjx-stretchy-v mjx-c, mjx-stretchy-h mjx-c {
+  font-family: MJXZERO, MJXTEX-S1, MJXTEX-S4, MJXTEX, MJXTEX-A ! important;
+}
+
+@font-face /* 0 */ {
+  font-family: MJXZERO;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Zero.woff") format("woff");
+}
+
+@font-face /* 1 */ {
+  font-family: MJXTEX;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Regular.woff") format("woff");
+}
+
+@font-face /* 2 */ {
+  font-family: MJXTEX-B;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Bold.woff") format("woff");
+}
+
+@font-face /* 3 */ {
+  font-family: MJXTEX-I;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-Italic.woff") format("woff");
+}
+
+@font-face /* 4 */ {
+  font-family: MJXTEX-MI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Main-Italic.woff") format("woff");
+}
+
+@font-face /* 5 */ {
+  font-family: MJXTEX-BI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Math-BoldItalic.woff") format("woff");
+}
+
+@font-face /* 6 */ {
+  font-family: MJXTEX-S1;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size1-Regular.woff") format("woff");
+}
+
+@font-face /* 7 */ {
+  font-family: MJXTEX-S2;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size2-Regular.woff") format("woff");
+}
+
+@font-face /* 8 */ {
+  font-family: MJXTEX-S3;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size3-Regular.woff") format("woff");
+}
+
+@font-face /* 9 */ {
+  font-family: MJXTEX-S4;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Size4-Regular.woff") format("woff");
+}
+
+@font-face /* 10 */ {
+  font-family: MJXTEX-A;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_AMS-Regular.woff") format("woff");
+}
+
+@font-face /* 11 */ {
+  font-family: MJXTEX-C;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Regular.woff") format("woff");
+}
+
+@font-face /* 12 */ {
+  font-family: MJXTEX-CB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Calligraphic-Bold.woff") format("woff");
+}
+
+@font-face /* 13 */ {
+  font-family: MJXTEX-FR;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Fraktur-Regular.woff") format("woff");
+}
+
+@font-face /* 14 */ {
+  font-family: MJXTEX-FRB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Fraktur-Bold.woff") format("woff");
+}
+
+@font-face /* 15 */ {
+  font-family: MJXTEX-SS;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Regular.woff") format("woff");
+}
+
+@font-face /* 16 */ {
+  font-family: MJXTEX-SSB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Bold.woff") format("woff");
+}
+
+@font-face /* 17 */ {
+  font-family: MJXTEX-SSI;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_SansSerif-Italic.woff") format("woff");
+}
+
+@font-face /* 18 */ {
+  font-family: MJXTEX-SC;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Script-Regular.woff") format("woff");
+}
+
+@font-face /* 19 */ {
+  font-family: MJXTEX-T;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Typewriter-Regular.woff") format("woff");
+}
+
+@font-face /* 20 */ {
+  font-family: MJXTEX-V;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Vector-Regular.woff") format("woff");
+}
+
+@font-face /* 21 */ {
+  font-family: MJXTEX-VB;
+  src: url("https://cdn.jsdelivr.net/npm/mathjax@3/es5/output/chtml/fonts/woff-v2/MathJax_Vector-Bold.woff") format("woff");
+}
+</style></head>
+
+
+<body class="type_doc">
+    
+    <div id="navbar">
+        <div id="navbar_menu">
+            <a class="site_title" href="https://en.wireless-tag.com/">
+                
+                    <img class="site_logo" src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/logo-en_CzSu.png" alt="wireless-tag wiki logo">
+                
+                
+        </a>
+            <a id="navbar_menu_btn"></a>
+        </div>
+        <div id="navbar_items">
+            <div>
+                <ul id="nav_left">
+<li class=""><a href="https://wiki.wireless-tag.com/en/">Home</a></li>
+<li class="sub_items active_parent"><a href="https://wiki.wireless-tag.com/docs/en/">Board</a><ul></ul>
+</li>
+<li class="sub_items "><a href="https://wiki.wireless-tag.com/faq/en/">FAQ</a><ul></ul>
+</li>
+<li class="sub_items "><a href="https://wiki.wireless-tag.com/en/tools/">Tools</a><ul></ul>
+</li>
+</ul>
+
+            </div>
+            <div>
+                <ul id="nav_right">
+<li class=""><a href="#" aria-disabled="true" tabindex="-1"><span id="navbar-search-slot" style="display:inline-flex;align-items:center;gap:.5rem"><a id="search"><span class="icon"></span><span class="placeholder">Search</span>
+                            <div id="search_hints">
+                                <span id="search_input_hint">Input keyword. Using Space to separate multiple keywords</span>
+                                <span id="search_loading_hint">Loading, please wait</span>
+                                <span id="search_download_err_hint">Fail download, Please retry or check network</span>
+                                <span id="search_other_docs_result_hint">Results form other doc</span>
+                                <span id="search_curr_doc_result_hint">Result form current doc</span>
+                            </div></a></span></a></li>
+<li class=""><a href="https://shop538225597.taobao.com/"><img src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/shop_CzSu.svg" style="height: 1.5em;vertical-align: middle;"></a></li>
+<li class=""><a target="_blank" href="https://github.com/wireless-tag-com"><img src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/github_CzSu.svg" style="height: 1.5em;vertical-align: middle;"></a></li>
+<li class="sub_items "><a><img src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/language_CzSu.svg" style="height: 1.5em;vertical-align: middle;">&nbsp;English</a><ul><li class="active"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_features.html">English</a></li>
+<li class=""><a href="https://wiki.wireless-tag.com/docs/zh/WT9932P4C61-TINY/board_features.html">中文</a></li>
+</ul></li>
+</ul>
+
+                <ul class="nav_plugins"><li><a id="themes" class="light"></a></li></ul><ul class="nav_plugins"><li></li></ul>
+            </div>
+        </div>
+    </div>
+    
+    <div id="wrapper">
+        <div id="sidebar_wrapper" style="width: calc(20% - 3px);">
+            <div id="sidebar">
+                <div id="sidebar_title">
+                    
+                </div>
+                <ul class="show">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/index.html"><span class="label">Introduction</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Development Environment</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/development-environment/esp-idf.html"><span class="label">Set Up ESP-IDF</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/development-environment/arduino-ide.html"><span class="label">Set Up a Development Environment with Arduino IDE</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ESP32</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active no_link"><a><span class="label">WT32-ETH01</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT32-ETH01/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT32-ETH01/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ESP32-S3</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active no_link"><a><span class="label">WT9932S3-NANO</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S3-NANO/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S3-NANO/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S3-NANO/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ESP32-S31</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active no_link"><a><span class="label">WT9932S31-TINY</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/sdmmc.html"><span class="label">Mount and Unmount a microSD Card</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Camera and Recording</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/as_uvc_camera.html"><span class="label">UVC Camera</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/dvp_to_rgb.html"><span class="label">DVP Camera Color Sampling</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/dvp_to_web.html"><span class="label">DVP Camera Web Preview</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/dvp_save_avi.html"><span class="label">DVP Recording to AVI</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/dvp_save_mjpeg.html"><span class="label">DVP Recording to MJPEG</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/wifi_provisioning.html"><span class="label">Wi-Fi Web Provisioning</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Arduino Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_boardinfo.html"><span class="label">Board information</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_rgbbutton.html"><span class="label">Button and RGB LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_buttonevents.html"><span class="label">Clicks and long presses</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_rgbeffects.html"><span class="label">RGB effects</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_wifistatusrgb.html"><span class="label">Wi-Fi status LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_wifitcpserver.html"><span class="label">TCP server</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_wifitcpclient.html"><span class="label">TCP client</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_sdcard.html"><span class="label">List microSD files</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_fourbitsd.html"><span class="label">Four-bit SDMMC</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_sdreadwrite.html"><span class="label">File readback test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_cameracapture.html"><span class="label">Capture a frame</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_cameralifecycle.html"><span class="label">Camera restart test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932S31-TINY/arduino_camerasnapshotsd.html"><span class="label">Save a BMP</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="active_parent no_link"><a><span class="label">ESP32-P4</span><span class="sub_indicator"></span></a><ul class="show">
+<li class="not_active no_link"><a><span class="label">WT99P461-S1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/Flashing_Guide.html"><span class="label">Flashing Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT99P4C5-S1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/Flashing_Guide.html"><span class="label">Flashing Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WTDKP4C5-S1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_useguide.html"><span class="label">User Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9932P4-TINY</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/board_videos.html"><span class="label">Related Videos</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/faq.html"><span class="label">FAQ</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/sdmmc.html"><span class="label">Mount and Unmount a microSD Card</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Display and Touch</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/dsi.html"><span class="label">MIPI DSI Color Bars</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/touch_draw.html"><span class="label">Touch Drawing</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/lvgl8_dsi.html"><span class="label">LVGL 8 Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/lvgl9_dsi.html"><span class="label">LVGL 9 Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/esp_gsp_dsi.html"><span class="label">ESP-GSP Brightness Slider (P4X only)</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/mjpeg_to_dsi.html"><span class="label">MJPEG Animation Playback</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Camera and Recording</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/as_uvc_camera.html"><span class="label">UVC Camera</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/csi_to_dsi.html"><span class="label">Camera Preview on the Display</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/csi_to_rgb.html"><span class="label">CSI Camera Color Sampling</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/csi_save_avi.html"><span class="label">CSI Recording to AVI</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/csi_save_mjpeg.html"><span class="label">CSI Recording to MJPEG</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/csi_save_h264.html"><span class="label">CSI Recording to H.264</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Arduino Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_boardinfo.html"><span class="label">Board information</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_rgbbutton.html"><span class="label">Button and RGB LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_buttonevents.html"><span class="label">Clicks and long presses</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_rgbeffects.html"><span class="label">RGB effects</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_sdcard.html"><span class="label">List microSD files</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_fourbitsd.html"><span class="label">Four-bit SDMMC</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_sdreadwrite.html"><span class="label">File readback test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_displaytouch.html"><span class="label">Touch drawing</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_cameracapture.html"><span class="label">Capture a frame</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_cameralifecycle.html"><span class="label">Camera restart test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_camerasnapshotsd.html"><span class="label">Save a BMP</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_cameradisplay.html"><span class="label">Live preview</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/arduino_cameradisplaysnapshot.html"><span class="label">Tap to save a photo</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="active_parent no_link"><a><span class="label">WT9932P4C61-TINY</span><span class="sub_indicator"></span></a><ul class="show">
+<li class="active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/sdmmc.html"><span class="label">Mount and Unmount a microSD Card</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Display and Touch</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/dsi.html"><span class="label">MIPI DSI Color Bars</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/touch_draw.html"><span class="label">Touch Drawing</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/lvgl8_dsi.html"><span class="label">LVGL 8 Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/lvgl9_dsi.html"><span class="label">LVGL 9 Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_gsp_dsi.html"><span class="label">ESP-GSP Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/mjpeg_to_dsi.html"><span class="label">MJPEG Animation Playback</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Camera and Recording</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/as_uvc_camera.html"><span class="label">UVC Camera</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_to_dsi.html"><span class="label">Camera Preview on the Display</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_to_rgb.html"><span class="label">CSI Camera Color Sampling</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_to_web.html"><span class="label">CSI Camera Web Preview</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_save_avi.html"><span class="label">CSI Recording to AVI</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_save_mjpeg.html"><span class="label">CSI Recording to MJPEG</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_save_h264.html"><span class="label">CSI Recording to H.264</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_hosted_ap.html"><span class="label">ESP-Hosted Wi-Fi AP</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_hosted_sta.html"><span class="label">ESP-Hosted Wi-Fi Station</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_hosted_provisioning.html"><span class="label">ESP-Hosted Web Provisioning</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/p4_flash_c61.html"><span class="label">Flash the Onboard C61 via P4</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Arduino Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_boardinfo.html"><span class="label">Board information</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_rgbbutton.html"><span class="label">Button and RGB LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_buttonevents.html"><span class="label">Clicks and long presses</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_rgbeffects.html"><span class="label">RGB effects</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_wifistatusrgb.html"><span class="label">Wi-Fi status LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_wifitcpserver.html"><span class="label">TCP server</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_wifitcpclient.html"><span class="label">TCP client</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_p4flashc61.html"><span class="label">Flash the onboard C61 via P4</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_sdcard.html"><span class="label">List microSD files</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_fourbitsd.html"><span class="label">Four-bit SDMMC</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_sdreadwrite.html"><span class="label">File readback test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_displaytouch.html"><span class="label">Touch drawing</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameracapture.html"><span class="label">Capture a frame</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameralifecycle.html"><span class="label">Camera restart test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_camerasnapshotsd.html"><span class="label">Save a BMP</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameradisplay.html"><span class="label">Live preview</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameradisplaysnapshot.html"><span class="label">Tap to save a photo</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9932P4-MINI-A1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-MINI-A1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-MINI-A1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4-MINI-A1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ESP32-C2</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active no_link"><a><span class="label">WT99C202-AI-S2</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C202-AI-S2/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C202-AI-S2/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C202-AI-S2/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9901C2-SN2</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9901C2-SN2/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9901C2-SN2/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9901C2-SN2/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT99C262-SG3</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C262-SG3/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C262-SG3/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9932C2-TINY</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/esp_at_getting_started.html"><span class="label">AT Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/wifi_provisioning.html"><span class="label">Wi-Fi Web Provisioning</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ESP32-C3</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active no_link"><a><span class="label">WT9901C3-SN2</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9901C3-SN2/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9901C3-SN2/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9901C3-SN2/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9932C3-TINY</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/esp_at_getting_started.html"><span class="label">AT Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/wifi_provisioning.html"><span class="label">Wi-Fi Web Provisioning</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Arduino Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_boardinfo.html"><span class="label">Board information</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_rgbbutton.html"><span class="label">Button and RGB LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_buttonevents.html"><span class="label">Clicks and long presses</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_rgbeffects.html"><span class="label">RGB effects</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_wifistatusrgb.html"><span class="label">Wi-Fi status LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_wifitcpserver.html"><span class="label">TCP server</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/arduino_wifitcpclient.html"><span class="label">TCP client</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT99C302-AI-S2</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C302-AI-S2/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C302-AI-S2/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99C302-AI-S2/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ZXAIEC43A</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/ZXAIEC43A/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/ZXAIEC43A/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/ZXAIEC43A/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">ESP32-C5</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active no_link"><a><span class="label">WT99P4C5-S1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P4C5-S1/Flashing_Guide.html"><span class="label">Flashing Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WTDKP4C5-S1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_useguide.html"><span class="label">User Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9932C5-TINY</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/esp_at_getting_started.html"><span class="label">AT Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/wifi_provisioning.html"><span class="label">Wi-Fi Web Provisioning</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Arduino Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_boardinfo.html"><span class="label">Board information</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_rgbbutton.html"><span class="label">Button and RGB LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_buttonevents.html"><span class="label">Clicks and long presses</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_rgbeffects.html"><span class="label">RGB effects</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_wifistatusrgb.html"><span class="label">Wi-Fi status LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_wifitcpserver.html"><span class="label">TCP server</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C5-TINY/arduino_wifitcpclient.html"><span class="label">TCP client</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="active_parent no_link"><a><span class="label">ESP32-C61</span><span class="sub_indicator"></span></a><ul class="show">
+<li class="not_active no_link"><a><span class="label">WT99P461-S1</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT99P461-S1/Flashing_Guide.html"><span class="label">Flashing Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">WT9932C61-TINY</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/esp_at_getting_started.html"><span class="label">AT Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/wifi_provisioning.html"><span class="label">Wi-Fi Web Provisioning</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="active_parent no_link"><a><span class="label">WT9932P4C61-TINY</span><span class="sub_indicator"></span></a><ul class="show">
+<li class="active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_features.html"><span class="label">Board Features</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_resources.html"><span class="label">Board Resources</span><span class=""></span></a></li>
+<li class="not_active no_link"><a><span class="label">Getting Started</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/getting_started.html"><span class="label">Getting Started Guide</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Basic Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/development_guide.html"><span class="label">RGB LED Control</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/button.html"><span class="label">Onboard Button Events</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/pipeline_basic.html"><span class="label">Pipeline Basics</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/sdmmc.html"><span class="label">Mount and Unmount a microSD Card</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Display and Touch</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/dsi.html"><span class="label">MIPI DSI Color Bars</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/touch_draw.html"><span class="label">Touch Drawing</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/lvgl8_dsi.html"><span class="label">LVGL 8 Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/lvgl9_dsi.html"><span class="label">LVGL 9 Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_gsp_dsi.html"><span class="label">ESP-GSP Brightness Slider</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/mjpeg_to_dsi.html"><span class="label">MJPEG Animation Playback</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Camera and Recording</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/as_uvc_camera.html"><span class="label">UVC Camera</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_to_dsi.html"><span class="label">Camera Preview on the Display</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_to_rgb.html"><span class="label">CSI Camera Color Sampling</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_to_web.html"><span class="label">CSI Camera Web Preview</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_save_avi.html"><span class="label">CSI Recording to AVI</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_save_mjpeg.html"><span class="label">CSI Recording to MJPEG</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/csi_save_h264.html"><span class="label">CSI Recording to H.264</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Wi-Fi and Provisioning</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_hosted_ap.html"><span class="label">ESP-Hosted Wi-Fi AP</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_hosted_sta.html"><span class="label">ESP-Hosted Wi-Fi Station</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/esp_hosted_provisioning.html"><span class="label">ESP-Hosted Web Provisioning</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/p4_flash_c61.html"><span class="label">Flash the Onboard C61 via P4</span><span class=""></span></a></li>
+</ul>
+</li>
+<li class="not_active no_link"><a><span class="label">Arduino Examples</span><span class="sub_indicator sub_indicator_collapsed"></span></a><ul class="">
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_boardinfo.html"><span class="label">Board information</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_rgbbutton.html"><span class="label">Button and RGB LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_buttonevents.html"><span class="label">Clicks and long presses</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_rgbeffects.html"><span class="label">RGB effects</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_wifistatusrgb.html"><span class="label">Wi-Fi status LED</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_wifitcpserver.html"><span class="label">TCP server</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_wifitcpclient.html"><span class="label">TCP client</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_p4flashc61.html"><span class="label">Flash the onboard C61 via P4</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_sdcard.html"><span class="label">List microSD files</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_fourbitsd.html"><span class="label">Four-bit SDMMC</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_sdreadwrite.html"><span class="label">File readback test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_displaytouch.html"><span class="label">Touch drawing</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameracapture.html"><span class="label">Capture a frame</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameralifecycle.html"><span class="label">Camera restart test</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_camerasnapshotsd.html"><span class="label">Save a BMP</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameradisplay.html"><span class="label">Live preview</span><span class=""></span></a></li>
+<li class="not_active with_link"><a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/arduino_cameradisplaysnapshot.html"><span class="label">Tap to save a photo</span><span class=""></span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+            </div>
+        </div>
+        <div class="gutter gutter-horizontal" style="width: 3px;"><div class="gutter_icon"></div></div><div id="article" style="width: calc(80% - 0px);">
+            <div id="menu_wrapper">
+                <div id="menu">
+                </div>
+            </div>
+            <div id="content_wrapper">
+                <div id="content_body">
+                    <div id="article_head">
+                        <div id="article_title">
+                            
+                            <h1>WT9932P4C61-TINY Feature Introduction</h1>
+                            
+                        </div>
+                        <div id="article_tags">
+                            <ul>
+                            
+                                <li>WT9932P4C61-TINY</li>
+                            
+                                <li>WT01P461-S1</li>
+                            
+                                <li>ESP32-P4</li>
+                            
+                                <li>ESP32-C61</li>
+                            
+                            </ul>
+                        </div>
+                        <div id="article_info">
+                        <div id="article_info_left">
+                            <span class="article_author">
+                                
+                            </span>
+                            
+                                <span class="article_date" title="Last modify date: 2026-09-22">
+                                    2026-09-22
+                                </span>
+                            
+                        </div>
+                        <div id="article_info_right">
+                            
+                        <div id="print_page"></div></div>
+                        </div>
+                    </div>
+                    <div id="article_tools">
+                        <span></span>
+                        <span id="toc_btn"></span>
+                    </div>
+                    <div id="update_history">
+                        
+                        
+                        <details>
+                        
+                            <summary>Update history</summary>
+                            <div>
+                                <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Version</th>
+                                                <th>Author</th>
+                                                <th>Update content</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            
+                                                <tr>
+                                                    <td>2026-09-22</td>
+                                                    <td>1.0.1</td>
+                                                    <td>Yobie Zhou</td>
+                                                    <td>
+                                                    
+                                                        Updated the board appearance image
+                                                    
+                                                    </td>
+                                                </tr>
+                                            
+                                                <tr>
+                                                    <td>2026-06-25</td>
+                                                    <td>1.0.0</td>
+                                                    <td>Kirto</td>
+                                                    <td>
+                                                    
+                                                        Initial document release
+                                                    
+                                                    </td>
+                                                </tr>
+                                            
+                                        </tbody>
+                                </table>
+                            </div>
+                        </details>
+                        
+                    </div>
+                    <div id="article_content">
+                        
+                            <p><img src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/WT9932P4C61-TINY_external_view_CzSu.png" alt="WT9932P4C61-TINY"></p>
+<blockquote>
+<p>Note: The MIPI CSI/DSI interfaces use Raspberry Pi pin order. Carefully check the FPC direction and pin order before connecting a display or camera.</p>
+</blockquote>
+<h2 id="1.-Introduction">1. Introduction<a class="anchor" href="#1.-Introduction">#</a></h2>
+<p><code>WT9932P4C61-TINY</code> is a mini development board designed for lightweight IoT development. It is based on Espressif <code>ESP32-P4 + ESP32-C61</code> chips and uses the Wireless-Tag <code>WT01P461-S1</code> module. With a compact <code>33 x 69 mm</code> form factor, the board combines high-performance processing, wireless connectivity, and rich peripheral expansion. It is suitable for smart home products, low-power IoT terminals, HMI development, image display, and camera application validation.</p>
+<p>The <code>ESP32-P4</code> on the board runs at up to <code>400MHz</code> and is suitable for display, image, USB, and general peripheral control tasks. The <code>ESP32-C61</code> provides Bluetooth and <code>Wi-Fi 6</code> dual-mode wireless communication. For hardware development, the board brings available pins out to <code>2.54mm</code> pin headers for breadboard prototyping, and integrates serial flashing, an <code>RGB</code> indicator, <code>EN</code> and <code>BOOT</code> buttons, and a power indicator. The power section uses a <code>DCDC</code> design and supports up to <code>2A</code> output current for stable peripheral power.</p>
+<hr>
+<h3 id="1.1-Core-Hardware-Configuration">1.1 Core Hardware Configuration<a class="anchor" href="#1.1-Core-Hardware-Configuration">#</a></h3>
+<ul>
+<li><strong>Core module</strong>: Wireless-Tag <code>WT01P461-S1</code> module.</li>
+<li><strong>Main processor</strong>: <code>ESP32-P4</code>, up to <code>400MHz</code>.</li>
+<li><strong>Wireless coprocessor</strong>: <code>ESP32-C61</code>, supporting Bluetooth and <code>Wi-Fi 6</code> dual-mode wireless communication.</li>
+<li><strong>Peripheral expansion</strong>: Onboard <code>MIPI CSI</code>, <code>MIPI DSI</code>, <code>MicroSD</code> card slot, <code>USB Serial/JTAG</code>, and <code>USB 2.0 OTG High-Speed</code> interfaces.</li>
+<li><strong>Pin headers</strong>: <code>J3</code> and <code>J4</code> dual-row <code>2.54mm</code> pin headers expose available <code>GPIO</code> pins for breadboard or perfboard expansion.</li>
+<li><strong>Debug resources</strong>: Onboard <code>RESET</code> button, <code>BOOT</code> button, and <code>WS2812 RGB LED</code>.</li>
+<li><strong>Power design</strong>: Powered through <code>USB Type-C</code>, with onboard <code>DCDC</code> output up to <code>2A</code>.</li>
+<li><strong>Board size</strong>: <code>33 x 69 mm</code>.</li>
+</ul>
+<hr>
+<h3 id="1.2-Design-Features">1.2 Design Features<a class="anchor" href="#1.2-Design-Features">#</a></h3>
+<ol>
+<li><strong>Dual-chip combination</strong>: Combines the high-performance processing capability of <code>ESP32-P4</code> with the wireless connectivity of <code>ESP32-C61</code>, balancing performance and cost.</li>
+<li><strong>Onboard RGB indicator</strong>: The <code>WS2812 RGB LED</code> is connected to <code>IO51</code> and can be used for status indication and basic interaction tests.</li>
+<li><strong>Dual USB development interfaces</strong>: A <code>USB Type-C</code> cable can be used for <code>P4</code> and <code>C61</code> development and debugging.</li>
+<li><strong>EN and BOOT buttons</strong>: Onboard reset and download-mode buttons make it easy to manually enter flashing mode.</li>
+<li><strong>Breadboard-friendly spacing</strong>: The pin headers use <code>2.54mm</code> pitch for prototyping and peripheral expansion.</li>
+<li><strong>MIPI CSI/DSI interfaces</strong>: Camera and display interfaces use Raspberry Pi compatible pin order for display and image capture validation.</li>
+<li><strong>Onboard MicroSD card slot</strong>: Supports a four-line <code>MicroSD</code> card interface for file systems, media resources, and data logging.</li>
+</ol>
+<hr>
+<h2 id="2.-Hardware-Peripherals">2. Hardware Peripherals<a class="anchor" href="#2.-Hardware-Peripherals">#</a></h2>
+<table>
+<thead>
+<tr>
+  <th>Peripheral</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>WS2812</code></td>
+  <td>Single-wire <code>RGB LED</code>, connected to <code>IO51</code></td>
+</tr>
+<tr>
+  <td><code>RESET</code> button</td>
+  <td>Used to reset the development board</td>
+</tr>
+<tr>
+  <td><code>BOOT</code> button</td>
+  <td>Used to manually enter download mode, connected to <code>IO35_BOOT</code></td>
+</tr>
+<tr>
+  <td><code>FUSB</code></td>
+  <td>Full-speed <code>USB</code>, used for power supply and firmware download/upgrade</td>
+</tr>
+<tr>
+  <td><code>HUSB</code></td>
+  <td>High-speed <code>USB</code></td>
+</tr>
+<tr>
+  <td><code>MIPI CSI FPC</code></td>
+  <td><code>1.0mm</code> pitch camera interface with Raspberry Pi pin order</td>
+</tr>
+<tr>
+  <td><code>MIPI DSI FPC</code></td>
+  <td><code>1.0mm</code> pitch display interface with Raspberry Pi pin order</td>
+</tr>
+<tr>
+  <td><code>MicroSD</code> card</td>
+  <td>Four-line <code>MicroSD</code> card interface</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="2.1-Component-Introduction">2.1 Component Introduction<a class="anchor" href="#2.1-Component-Introduction">#</a></h3>
+<table>
+<thead>
+<tr>
+  <th>No.</th>
+  <th>Component</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>J1</code></td>
+  <td><code>MIPI DSI Connector</code></td>
+  <td><code>FPC</code> connector for connecting an <code>LCD</code> expansion board. Compatible with <code>1.0mm</code> pitch, <code>0.7mm</code> pin width, <code>0.3mm</code> thickness, and <code>15Pin</code> FPC cables.</td>
+</tr>
+<tr>
+  <td><code>J2</code></td>
+  <td><code>MIPI CSI Connector</code></td>
+  <td><code>FPC</code> connector for connecting an external camera module and transmitting image data. Compatible with <code>1.0mm</code> pitch, <code>0.7mm</code> pin width, <code>0.3mm</code> thickness, and <code>15Pin</code> FPC cables.</td>
+</tr>
+<tr>
+  <td><code>J3</code>, <code>J4</code></td>
+  <td><code>2.54mm</code> pin header interface</td>
+  <td>All available <code>GPIO</code> pins are routed to pin headers <code>J3</code> and <code>J4</code>, using <code>2.54mm</code> pitch through-hole headers.</td>
+</tr>
+<tr>
+  <td><code>J5</code></td>
+  <td><code>IPEX</code> antenna socket</td>
+  <td>Used to connect an external <code>FPC</code> antenna.</td>
+</tr>
+<tr>
+  <td><code>J6</code></td>
+  <td><code>WS2812 RGB</code> LED</td>
+  <td>Single-wire interface, usable as an indicator LED.</td>
+</tr>
+<tr>
+  <td><code>J7</code>, <code>J8</code></td>
+  <td>Tactile switches</td>
+  <td>Connected to <code>RESET</code> and <code>BOOT</code>. <code>BOOT</code> corresponds to <code>IO35</code>, which can be used as a normal button after boot.</td>
+</tr>
+<tr>
+  <td><code>J9</code></td>
+  <td><code>USB Serial/JTAG Port</code></td>
+  <td><code>USB Type-C</code> interface supporting <code>USB 2.0 Full-Speed</code>. It can download firmware to <code>ESP32-P4</code>, communicate through the <code>USB</code> protocol, or be used for <code>JTAG</code> debugging.</td>
+</tr>
+<tr>
+  <td><code>J10</code></td>
+  <td><code>USB 2.0 Type-C Port</code></td>
+  <td>Connected to the <code>ESP32-P4 USB 2.0 OTG High-Speed</code> interface and compliant with the <code>USB 2.0</code> standard. When used as a <code>USB Host</code>, it can provide up to <code>500mA</code> externally.</td>
+</tr>
+<tr>
+  <td><code>J11</code></td>
+  <td><code>MicroSD Card Slot</code></td>
+  <td>Supports <code>MicroSD</code> cards in <code>4-bit</code> mode.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3 id="2.2-Interface-Footprints">2.2 Interface Footprints<a class="anchor" href="#2.2-Interface-Footprints">#</a></h3>
+<table>
+<thead>
+<tr>
+  <th>Interface</th>
+  <th>Footprint</th>
+  <th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>MIPI DSI FPC</code></td>
+  <td><code>FPC_SMD_1.0K-FX-15PWBG</code></td>
+  <td>Pay attention to the pin order</td>
+</tr>
+<tr>
+  <td><code>MIPI CSI FPC</code></td>
+  <td><code>FPC_SMD_15P-P1.00_HDGC_1.0K-GT-15PB</code></td>
+  <td>Pay attention to the pin order</td>
+</tr>
+<tr>
+  <td><code>MicroSD</code> card interface</td>
+  <td><code>MicroSD-SMD_MicroSD-PUSH</code></td>
+  <td>Push-push card slot</td>
+</tr>
+<tr>
+  <td>Pin header x2</td>
+  <td><code>HDR-TH_27P-P2.54-V-M</code></td>
+  <td>Pitch supports perfboard/breadboard</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3.-Pin-Description">3. Pin Description<a class="anchor" href="#3.-Pin-Description">#</a></h2>
+<h3 id="3.1-%3Ccode%3EJ1%3C/code%3E-MIPI-DSI-FPC">3.1 <code>J1</code> MIPI DSI FPC<a class="anchor" href="#3.1-%3Ccode%3EJ1%3C/code%3E-MIPI-DSI-FPC">#</a></h3>
+<p><code>J1</code> is the <code>MIPI DSI FPC</code> interface, using <code>1.0mm</code> pitch, <code>15Pin</code>, drawer type, bottom contact, and horizontal mounting. Pay attention to the FPC pin order when using it.</p>
+<table>
+<thead>
+<tr>
+  <th>No.</th>
+  <th>Pin</th>
+  <th>Description</th>
+  <th>Voltage Range</th>
+  <th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><code>DSI_DATAN1</code></td>
+  <td><code>DSI</code> data lane 1 differential N</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><code>DSI_DATAP1</code></td>
+  <td><code>DSI</code> data lane 1 differential P</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><code>DSI_CLKN</code></td>
+  <td><code>DSI</code> clock differential N</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><code>DSI_CLKP</code></td>
+  <td><code>DSI</code> clock differential P</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><code>DSI_DATAN0</code></td>
+  <td><code>DSI</code> data lane 0 differential N</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>9</td>
+  <td><code>DSI_DATAP0</code></td>
+  <td><code>DSI</code> data lane 0 differential P</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>10</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>11</td>
+  <td><code>IO8</code></td>
+  <td><code>I2C SCL</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>12</td>
+  <td><code>IO7</code></td>
+  <td><code>I2C SDA</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>13</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>14</td>
+  <td><code>VCC</code></td>
+  <td>Power output</td>
+  <td><code>3.3V</code></td>
+  <td>Do not use as power input</td>
+</tr>
+<tr>
+  <td>15</td>
+  <td><code>VCC</code></td>
+  <td>Power output</td>
+  <td><code>3.3V</code></td>
+  <td>Do not use as power input</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3.2-%3Ccode%3EJ2%3C/code%3E-MIPI-CSI-FPC">3.2 <code>J2</code> MIPI CSI FPC<a class="anchor" href="#3.2-%3Ccode%3EJ2%3C/code%3E-MIPI-CSI-FPC">#</a></h3>
+<p><code>J2</code> is the <code>MIPI CSI FPC</code> interface, using <code>1.0mm</code> pitch, <code>15Pin</code>, drawer type, single-sided contacts, and vertical mounting. Pay attention to the FPC pin order when using it.</p>
+<table>
+<thead>
+<tr>
+  <th>No.</th>
+  <th>Pin</th>
+  <th>Description</th>
+  <th>Voltage Range</th>
+  <th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><code>CSI_DATAN0</code></td>
+  <td><code>CSI</code> data lane 0 differential N</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><code>CSI_DATAP0</code></td>
+  <td><code>CSI</code> data lane 0 differential P</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><code>CSI_DATAN1</code></td>
+  <td><code>CSI</code> data lane 1 differential N</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><code>CSI_DATAP1</code></td>
+  <td><code>CSI</code> data lane 1 differential P</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><code>CSI_CLKN</code></td>
+  <td><code>CSI</code> clock differential N</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>9</td>
+  <td><code>CSI_CLKP</code></td>
+  <td><code>CSI</code> clock differential P</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>10</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>11</td>
+  <td><code>IO1</code></td>
+  <td>Camera reset pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>12</td>
+  <td><code>IO0</code></td>
+  <td>Unused pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>13</td>
+  <td><code>IO8</code></td>
+  <td><code>I2C SCL</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>14</td>
+  <td><code>IO7</code></td>
+  <td><code>I2C SDA</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>15</td>
+  <td><code>VCC</code></td>
+  <td>Power output</td>
+  <td><code>3.3V</code></td>
+  <td>Do not use as power input</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3.3-%3Ccode%3EJ9%3C/code%3E%2C-%3Ccode%3EJ10%3C/code%3E-USB-Type-C-Interfaces">3.3 <code>J9</code>, <code>J10</code> USB Type-C Interfaces<a class="anchor" href="#3.3-%3Ccode%3EJ9%3C/code%3E%2C-%3Ccode%3EJ10%3C/code%3E-USB-Type-C-Interfaces">#</a></h3>
+<p><code>J9</code> and <code>J10</code> are <code>USB 2.0 Type-C</code> interfaces and can be used for firmware download and power supply. <code>J9</code> is a full-speed <code>USB 2.0</code> interface with a maximum theoretical speed of <code>12Mbps</code>, using <code>IO24</code> and <code>IO25</code>. <code>J10</code> is a high-speed <code>USB 2.0</code> interface with a maximum theoretical speed of <code>480Mbps</code>, using dedicated <code>USB</code> pins.</p>
+<h3 id="3.4-%3Ccode%3EJ11%3C/code%3E-MicroSD-Card-Interface">3.4 <code>J11</code> MicroSD Card Interface<a class="anchor" href="#3.4-%3Ccode%3EJ11%3C/code%3E-MicroSD-Card-Interface">#</a></h3>
+<p><code>J11</code> is a push-push <code>MicroSD</code> card interface. Its power supply uses <code>LDO_VO4</code>, which can be configured to support <code>1.8V</code>. Pull-ups also use <code>LDO_VO4</code>.</p>
+<blockquote>
+<p>Note: Refer to the schematic and the official pin definition for the final <code>MicroSD</code> signal definitions.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+  <th>No.</th>
+  <th>Pin</th>
+  <th>Description</th>
+  <th>Voltage Range</th>
+  <th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><code>IO41</code></td>
+  <td>Four-line <code>SDIO</code> signal</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><code>IO42</code></td>
+  <td>Four-line <code>SDIO</code> signal</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><code>IO44</code></td>
+  <td>Four-line <code>SDIO</code> signal</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><code>LDO_VO4</code></td>
+  <td><code>SD</code> card power supply</td>
+  <td><code>LDO_VO4</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><code>IO43</code></td>
+  <td>Four-line <code>SDIO</code> signal</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><code>IO39</code></td>
+  <td>Four-line <code>SDIO</code> signal</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><code>IO40</code></td>
+  <td>Four-line <code>SDIO</code> signal</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="3.5-%3Ccode%3EJ3%3C/code%3E%2C-%3Ccode%3EJ4%3C/code%3E-Pin-Header-Interfaces">3.5 <code>J3</code>, <code>J4</code> Pin Header Interfaces<a class="anchor" href="#3.5-%3Ccode%3EJ3%3C/code%3E%2C-%3Ccode%3EJ4%3C/code%3E-Pin-Header-Interfaces">#</a></h3>
+<p><code>J3</code> and <code>J4</code> are common <code>2.54mm</code> pitch pin header interfaces.</p>
+<p><strong>J3 pin definition:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>No.</th>
+  <th>Pin</th>
+  <th>Description</th>
+  <th>Voltage Range</th>
+  <th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><code>GND</code></td>
+  <td>Power ground</td>
+  <td><code>0V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><code>C61_IO9</code></td>
+  <td><code>C61</code> general-purpose input/output pin 9 / <code>C61 BOOT</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><code>C61_EN</code></td>
+  <td><code>C61</code> reset enable pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><code>C61_U0TXD</code></td>
+  <td><code>C61 UART0 TX</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><code>C61_U0RXD</code></td>
+  <td><code>C61 UART0 RX</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><code>3.3V</code></td>
+  <td><code>3.3V</code> power output</td>
+  <td><code>3.3V</code></td>
+  <td>Do not input <code>3.3V</code></td>
+</tr>
+<tr>
+  <td>9</td>
+  <td><code>3.3V</code></td>
+  <td><code>3.3V</code> power output</td>
+  <td><code>3.3V</code></td>
+  <td>Do not input <code>3.3V</code></td>
+</tr>
+<tr>
+  <td>10</td>
+  <td><code>C61_IO0</code></td>
+  <td><code>C61</code> general-purpose input/output pin 0</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>11</td>
+  <td><code>C61_IO1</code></td>
+  <td><code>C61</code> general-purpose input/output pin 1</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>12</td>
+  <td><code>C61_IO4</code></td>
+  <td><code>C61</code> general-purpose input/output pin 4</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>13</td>
+  <td><code>C61_IO5</code></td>
+  <td><code>C61</code> general-purpose input/output pin 5</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>14</td>
+  <td><code>C61_IO6</code></td>
+  <td><code>C61</code> general-purpose input/output pin 6</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>15</td>
+  <td><code>C61_IO7</code></td>
+  <td><code>C61</code> general-purpose input/output pin 7</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>16</td>
+  <td><code>C61_IO8</code></td>
+  <td><code>C61</code> general-purpose input/output pin 8</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>17</td>
+  <td><code>IO3</code></td>
+  <td>General-purpose input/output pin 3</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>18</td>
+  <td><code>IO4</code></td>
+  <td>General-purpose input/output pin 4</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>19</td>
+  <td><code>IO5</code></td>
+  <td>General-purpose input/output pin 5</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>20</td>
+  <td><code>IO6</code></td>
+  <td>General-purpose input/output pin 6</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>21</td>
+  <td><code>IO9</code></td>
+  <td>General-purpose input/output pin 9</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>22</td>
+  <td><code>IO10</code></td>
+  <td>General-purpose input/output pin 10</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>23</td>
+  <td><code>IO11</code></td>
+  <td>General-purpose input/output pin 11</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>24</td>
+  <td><code>IO20</code></td>
+  <td>General-purpose input/output pin 20</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>25</td>
+  <td><code>IO21</code></td>
+  <td>General-purpose input/output pin 21</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>26</td>
+  <td><code>IO22</code></td>
+  <td>General-purpose input/output pin 22</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>27</td>
+  <td><code>IO23</code></td>
+  <td>General-purpose input/output pin 23</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>J4 pin definition:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>No.</th>
+  <th>Pin</th>
+  <th>Description</th>
+  <th>Voltage Range</th>
+  <th>Remarks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><code>5V</code></td>
+  <td><code>5V</code> power</td>
+  <td><code>5V</code></td>
+  <td>If <code>J9</code> and <code>J10</code> are both connected, the board internally prioritizes <code>J9</code> for power supply</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><code>IO50</code></td>
+  <td>General-purpose input/output pin 50</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><code>IO49</code></td>
+  <td>General-purpose input/output pin 49</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><code>IO48</code></td>
+  <td>General-purpose input/output pin 48</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><code>IO47</code></td>
+  <td>General-purpose input/output pin 47</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><code>IO46</code></td>
+  <td>General-purpose input/output pin 46</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>7</td>
+  <td><code>IO45</code></td>
+  <td>General-purpose input/output pin 45</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>8</td>
+  <td><code>IO44</code></td>
+  <td>General-purpose input/output pin 44</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>9</td>
+  <td><code>IO43</code></td>
+  <td>General-purpose input/output pin 43</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>10</td>
+  <td><code>IO39</code></td>
+  <td>General-purpose input/output pin 39</td>
+  <td><code>0V/LDO_VO4</code></td>
+  <td>Can also be used as general input/output</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td><code>LDO_VO4</code></td>
+  <td><code>SD</code> card power output control pin</td>
+  <td><code>LDO_VO4</code></td>
+  <td>Controls power for <code>IO39-IO48</code> and can be configured by software</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td><code>IO36</code></td>
+  <td>General-purpose input/output pin 36</td>
+  <td><code>0V/3.3V</code></td>
+  <td><code>strapping</code> pin</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td><code>IO34</code></td>
+  <td>General-purpose input/output pin 34</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>14</td>
+  <td><code>IO31</code></td>
+  <td>General-purpose input/output pin 31</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>15</td>
+  <td><code>IO29</code></td>
+  <td>General-purpose input/output pin 29</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>16</td>
+  <td><code>IO28</code></td>
+  <td>General-purpose input/output pin 28</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>17</td>
+  <td><code>IO27</code></td>
+  <td>General-purpose input/output pin 27</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>18</td>
+  <td><code>IO26</code></td>
+  <td>General-purpose input/output pin 26</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>19</td>
+  <td><code>IO30</code></td>
+  <td>General-purpose input/output pin 30</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>20</td>
+  <td><code>IO32</code></td>
+  <td>General-purpose input/output pin 32</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>21</td>
+  <td><code>IO33</code></td>
+  <td>General-purpose input/output pin 33</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>22</td>
+  <td><code>IO35_BOOT</code></td>
+  <td>General-purpose input/output pin 35 / <code>BOOT</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td><code>strapping</code> pin</td>
+</tr>
+<tr>
+  <td>23</td>
+  <td><code>IO37_U0TXD</code></td>
+  <td>General-purpose input/output pin 37 / UART <code>0TX</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>24</td>
+  <td><code>IO38_U0RXD</code></td>
+  <td>General-purpose input/output pin 38 / UART <code>0RX</code> pin</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>25</td>
+  <td><code>IO40</code></td>
+  <td>General-purpose input/output pin 40</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>26</td>
+  <td><code>IO41</code></td>
+  <td>General-purpose input/output pin 41</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+<tr>
+  <td>27</td>
+  <td><code>IO42</code></td>
+  <td>General-purpose input/output pin 42</td>
+  <td><code>0V/3.3V</code></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Note: After reset, the <code>strapping</code> pin levels determine whether the board enters download mode.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+  <th>Boot Mode</th>
+  <th><code>GPIO35</code></th>
+  <th><code>GPIO36</code></th>
+  <th><code>GPIO37</code></th>
+  <th><code>GPIO38</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>SPI Boot</code></td>
+  <td>1</td>
+  <td>Any</td>
+  <td>Any</td>
+  <td>Any</td>
+</tr>
+<tr>
+  <td><code>Joint Download Boot</code></td>
+  <td>0</td>
+  <td>1</td>
+  <td>Any</td>
+  <td>Any</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Note: The <code>TX0</code>, <code>RX0</code>, <code>EN</code>, and <code>BOOT</code> signals of the <code>C61</code> in the module are connected on the development board to <code>C61</code> pins 53, 54, 52, and 2 respectively.</p>
+</blockquote>
+<hr>
+<h2 id="4.-Power-Characteristics">4. Power Characteristics<a class="anchor" href="#4.-Power-Characteristics">#</a></h2>
+<p>The <code>WT9932P4C61-TINY</code> development board can be powered through a <code>USB Type-C</code> cable, and can also be connected to a computer <code>USB</code> port during debugging.</p>
+<ul>
+<li>Use a good-quality <code>USB-C</code> cable to ensure stable power supply.</li>
+<li>If the board is powered from a computer <code>USB</code> port, the port should provide at least <code>5V@1A</code>.</li>
+<li>A <code>5V/1A</code> or higher power adapter is recommended.</li>
+<li>The board power section uses a <code>DCDC</code> design and supports up to <code>2A</code> output current.</li>
+<li>When <code>J10</code> is used as a <code>USB Host</code>, it can provide up to <code>500mA</code> externally.</li>
+<li>The <code>3.3V</code> pins on the headers are power outputs. Do not use them as <code>3.3V</code> inputs.</li>
+<li>The <code>MicroSD</code> interface power uses <code>LDO_VO4</code>, which can be configured to support <code>1.8V</code>.</li>
+</ul>
+<p>If the <code>UART</code> connection appears and disappears after connecting <code>FUSB</code>, try holding the <code>BOOT</code> button, pressing the <code>RESET</code> button, and then releasing <code>BOOT</code> to manually enter download mode.</p>
+
+                        
+                    </div>
+                </div>
+                <div id="previous_next">
+                    <div id="previous">
+                        
+                        <a href="https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/wifi_provisioning.html">
+                            <span class="icon"></span>
+                            <span class="label">Wi-Fi Web Provisioning</span>
+                        </a>
+                        
+                    </div>
+                    <div id="next">
+                        
+                        <a href="https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_resources.html">
+                            <span class="label">Board Resources</span>
+                            <span class="icon"></span>
+                        </a>
+                        
+                    </div>
+                </div>
+                <div id="comments-container"></div>
+            </div>
+            <div id="toc_wrapper">
+                <div id="toc">
+                    <div id="toc_content"><ol class="toc-list "><li class="toc-list-item"><a href="#1.-Introduction" class="toc-link node-name--H2 ">1. Introduction</a><ol class="toc-list  is-collapsible is-collapsed"><li class="toc-list-item"><a href="#1.1-Core-Hardware-Configuration" class="toc-link node-name--H3 ">1.1 Core Hardware Configuration</a></li><li class="toc-list-item"><a href="#1.2-Design-Features" class="toc-link node-name--H3 ">1.2 Design Features</a></li></ol></li><li class="toc-list-item"><a href="#2.-Hardware-Peripherals" class="toc-link node-name--H2 ">2. Hardware Peripherals</a><ol class="toc-list  is-collapsible is-collapsed"><li class="toc-list-item"><a href="#2.1-Component-Introduction" class="toc-link node-name--H3 ">2.1 Component Introduction</a></li><li class="toc-list-item"><a href="#2.2-Interface-Footprints" class="toc-link node-name--H3 ">2.2 Interface Footprints</a></li></ol></li><li class="toc-list-item"><a href="#3.-Pin-Description" class="toc-link node-name--H2 ">3. Pin Description</a><ol class="toc-list  is-collapsible"><li class="toc-list-item"><a href="#3.1-%3Ccode%3EJ1%3C/code%3E-MIPI-DSI-FPC" class="toc-link node-name--H3 ">3.1 J1 MIPI DSI FPC</a></li><li class="toc-list-item"><a href="#3.2-%3Ccode%3EJ2%3C/code%3E-MIPI-CSI-FPC" class="toc-link node-name--H3 ">3.2 J2 MIPI CSI FPC</a></li><li class="toc-list-item"><a href="#3.3-%3Ccode%3EJ9%3C/code%3E%2C-%3Ccode%3EJ10%3C/code%3E-USB-Type-C-Interfaces" class="toc-link node-name--H3 ">3.3 J9, J10 USB Type-C Interfaces</a></li><li class="toc-list-item is-active-li"><a href="#3.4-%3Ccode%3EJ11%3C/code%3E-MicroSD-Card-Interface" class="toc-link node-name--H3  is-active-link">3.4 J11 MicroSD Card Interface</a></li><li class="toc-list-item"><a href="#3.5-%3Ccode%3EJ3%3C/code%3E%2C-%3Ccode%3EJ4%3C/code%3E-Pin-Header-Interfaces" class="toc-link node-name--H3 ">3.5 J3, J4 Pin Header Interfaces</a></li></ol></li><li class="toc-list-item"><a href="#4.-Power-Characteristics" class="toc-link node-name--H2 ">4. Power Characteristics</a></li></ol></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a id="to_top" href="#"></a>
+    <div id="doc_footer">
+        <div id="footer">
+            <div id="footer_top">
+                <ul>
+<li><a>links</a><ul><li><a target="_blank" href="https://www.wireless-tag.com/">Wireless-tag</a></li>
+<li><a href="https://shop538225597.taobao.com/">Shop</a></li>
+</ul>
+</li>
+<li><a>Source Code</a><ul><li><a target="_blank" href="https://github.com/wireless-tag-com">Wiki source</a></li>
+<li><a target="_blank" href="https://github.com/wireless-tag-com">Open Source Projects</a></li>
+</ul>
+</li>
+<li><a>Follow us</a><ul><li><a target="_blank" href="https://shop538225597.taobao.com/">AliExpress</a></li>
+<li><a target="_blank" href="https://github.com/wireless-tag-com">github</a></li>
+<li><a></a><a>Wechat</a><img src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/wechat_CzSu.png">
+</li>
+</ul>
+</li>
+<li><a>Contact us</a><ul><li><a>Tel: +86 18122057087</a>
+</li>
+<li><a>Business support: gtm@wireless-tag.com</a>
+</li>
+<li><a>Address: 深圳市南山区国际创新谷6栋A座801</a>
+</li>
+</ul>
+</li>
+</ul>
+
+            </div>
+            <div id="footer_bottom">
+                <ul>
+<li><a target="_blank" href="https://www.wireless-tag.com/">深圳市启明云端科技有限公司Copyright © 2023 All rights reserved</a></li>
+<li><a target="_blank" href="https://beian.miit.gov.cn/">粤ICP备18106537号-2</a></li>
+</ul>
+
+            </div>
+        </div>
+    </div>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/mermaid.min_CzSu.js"></script>
+    
+        <script>mermaid.initialize({startOnLoad:true});</script>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/tocbot.min_CzSu.js"></script>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/main_CzSu.js"></script>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/viewer.min_CzSu.js"></script>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/prism.min_CzSu.js"></script>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/search_main_CzSu.js"></script>
+    
+        <script src="WT9932P4C61-TINY%20Feature%20Introduction%20-%20wireless-tag%20Wiki_files/custom_CzSu.js"></script>
+    
+
+
+<div id="search_wrapper">        <div>            <div id="search_content">                <div id="search_title">                    <div>                        <input id="search_input" placeholder="Input keyword. Using Space to separate multiple keywords">                    </div>                </div>                <div id="search_result">                    <div id="search_result_name"></div>                    <div id="search_result_content"></div>                </div>            </div>        </div><a class="close"></a></div></body></html>

@@ -1,0 +1,36 @@
+/home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/build/libraries/lvgl/misc/lv_anim.c.o: \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_anim.c \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_anim.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../lv_conf_internal.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../lv_conf_kconfig.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/qio_qspi/include/sdkconfig.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_attr.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_assert.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_libc/platform_include/assert.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/RadioReveil/lv_conf.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../hal/lv_hal_tick.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../hal/../lv_conf_internal.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_assert.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_log.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_types.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_mem.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_timer.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_math.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_gc.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/lv_ll.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/lv_img_cache.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/lv_img_decoder.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../lv_conf_internal.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/lv_img_buf.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_color.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/../lv_conf_internal.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_assert.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_math.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_types.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_area.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_fs.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_types.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/lv_draw_mask.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../draw/../misc/lv_math.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../core/lv_obj_pos.h \
+ /home/thierry/Arduino/libraries/lvgl/src/misc/../core/../misc/lv_area.h

@@ -1,0 +1,10 @@
+/RadioReveil/wifi_prive.h
+outils/sdk-p4-sendspin/lib/*.a
+outils/sdk-p4-sendspin/lib/*.elf
+
+# Bibliothèques et binaires ESP-IDF
+*.a
+*.elf
+*.o
+outils/sdk-p4-sendspin/bin/
+outils/sdk-p4-sendspin/lib/*.bin

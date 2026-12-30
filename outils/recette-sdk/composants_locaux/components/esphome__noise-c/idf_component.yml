@@ -1,0 +1,8 @@
+dependencies:
+  espressif/libsodium: "^1.0.22~1"
+description: noise-c
+repository: git://github.com/esphome-libs/noise-c.git
+repository_info:
+  commit_sha: e6c00142f34ce52d32ef24b9128410729c21a8fb
+  path: .
+version: 0.1.32
