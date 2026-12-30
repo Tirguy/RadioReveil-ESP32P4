@@ -1,0 +1,12 @@
+# Rôles Sendspin compilés : lecteur, contrôleur, métadonnées et pochettes.
+CONFIG_SENDSPIN_ENABLE_PLAYER=y
+CONFIG_SENDSPIN_ENABLE_CONTROLLER=y
+CONFIG_SENDSPIN_ENABLE_METADATA=y
+CONFIG_SENDSPIN_ENABLE_ARTWORK=y
+# Rôles inutiles pour le radio-réveil (mettre y pour les réactiver).
+CONFIG_SENDSPIN_ENABLE_COLOR=n
+CONFIG_SENDSPIN_ENABLE_VISUALIZER=n
+CONFIG_SENDSPIN_ENABLE_SOURCE=n
+# Détection de la connexion WebSocket entrante exigée par Sendspin.
+CONFIG_HTTPD_WS_SUPPORT=y
+CONFIG_HTTPD_WS_POST_HANDSHAKE_CB_SUPPORT=y

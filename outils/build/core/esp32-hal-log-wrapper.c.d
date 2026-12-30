@@ -1,0 +1,24 @@
+/home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/build/core/esp32-hal-log-wrapper.c.o: \
+ /home/thierry/.arduino15/packages/esp32/hardware/esp32/4.0.0/cores/esp32/esp32-hal-log-wrapper.c \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/qio_qspi/include/sdkconfig.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_rom/include/esp_rom_sys.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/soc/esp32p4/include/soc/reset_reasons.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/soc/esp32p4/include/soc/soc_caps.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/soc/include/soc/soc_caps_eval.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_config.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_level.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_assert.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_libc/platform_include/assert.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_color.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_buffer.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_timestamp.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_write.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_format.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_args.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_macros.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_assert.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_compiler.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_log_attr.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/esp_common/include/esp_attr.h \
+ /home/thierry/DEV/RadioReveil-ESP32-P4.Tiny/outils/sdk-p4-sendspin/include/log/include/esp_private/log_attr.h

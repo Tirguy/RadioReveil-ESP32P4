@@ -1,0 +1,42 @@
+dependencies:
+  # Required IDF version
+  idf: ">=5.3"
+  espressif/esp32-camera:
+    version: "master"
+    git: https://github.com/espressif/esp32-camera.git
+    require: public
+    rules:
+      - if: "target in [esp32, esp32s2, esp32s3]"
+  espressif/esp_matter:
+    version: "1.6"
+    require: public
+    rules:
+      - if: "target not in [esp32c2, esp32p4, esp32c61]"
+  espressif/esp_video:
+    version: ">=2.3.0"
+    require: public
+    rules:
+      - if: "idf_version >= 5.4 && target in [esp32s3, esp32p4, esp32s31]"
+  # LC3 codec for the LE Audio
+  espressif/esp_audio_codec:
+    version: "^2.6.2"
+    require: public
+    rules:
+      - if: "target in [esp32s31, esp32h4]"
+  # Lecteur Sendspin (version 0.10.0 épinglée par son empreinte Git)
+  sendspin-cpp:
+    git: https://github.com/Sendspin/sendspin-cpp.git
+    version: "a10289a838a0c3e777efdd73b8ad19506b8f2bc9"
+    require: public
+    rules:
+      - if: "target in [esp32p4]"
+  # Copie locale : utilise le libsodium d'Espressif au lieu de celui d'ESPHome
+  esphome/noise-c:
+    override_path: "../composants_locaux/components/esphome__noise-c"
+    rules:
+      - if: "target in [esp32p4]"
+  mushbraindave/esp_cam_sensor_imx:
+    version: "^0.4.0"
+    require: public
+    rules:
+      - if: "idf_version >= 5.4 && target in [esp32p4]"
